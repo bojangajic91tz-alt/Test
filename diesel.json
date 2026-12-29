@@ -1,0 +1,13 @@
+{
+ "source": "benzinpreis-aktuell.de (MTS-K)",
+ "days": {
+  "2026-12-29": {
+   "avg": 2.15,
+   "n": 1
+  }
+ },
+ "latest": {
+  "p": 2.15,
+  "t": "2026-12-29T13:10:01"
+ }
+}
